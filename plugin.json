@@ -1,0 +1,18 @@
+{
+  "name": "reel-scrubber",
+  "displayName": "Reel Scrubber",
+  "version": "1.0.0",
+  "description": "Local short-form video analysis and multimodal dossier pipeline for Google Antigravity — transcribe speech with faster-whisper, capture 0–3s hook frames and contact sheets, compute pacing features, and search transcripts locally.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Satyam Chanana",
+    "url": "https://github.com/satyamchanana"
+  },
+  "homepage": "https://github.com/satyamchanana/reel-scrubber-marketplace",
+  "repository": "https://github.com/satyamchanana/reel-scrubber-marketplace",
+  "suggestedPrompts": [
+    "Ingest my local folder of exported reels and compare top vs bottom quartile hooks",
+    "What do this creator's best reels do in the first 3 seconds that weak ones don't?",
+    "Search all ingested video transcripts for recurring themes or keywords"
+  ]
+}

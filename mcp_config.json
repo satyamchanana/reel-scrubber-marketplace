@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "reel-scrubber": {
+      "command": "${REEL_SCRUBBER_PYTHON}",
+      "args": ["-m", "reel_scrubber.mcp_server"],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONPATH": "${PLUGIN_ROOT}/src",
+        "REEL_SCRUBBER_HOME": "${PLUGIN_DATA}"
+      },
+      "variables": [
+        {
+          "name": "REEL_SCRUBBER_PYTHON",
+          "title": "Python Executable Path",
+          "description": "Absolute path to your Python 3.11/3.12 executable with faster-whisper, pillow, and mcp installed (see README.md)."
+        }
+      ]
+    }
+  }
+}

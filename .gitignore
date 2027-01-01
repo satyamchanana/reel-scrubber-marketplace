@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+
+# Corpus, logs, and scratch state
+data/
+.superpowers/
+
+# Secrets and session files
+.env
+*.session
+cookies*.txt
+*.lock
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
